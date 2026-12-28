@@ -23,6 +23,7 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | NTA-002 | Network Traffic Analysis / Detection Engineering | [TCP SYN Scan Detection](blue-team/network-traffic-analysis-002/README.md) |
 | NTA-003 | Network Intrusion Detection / Detection Engineering | [Suricata IDS — Detection Tuning](blue-team/network-traffic-analysis-003/README.md) |
 | EPS-001 | Endpoint Security / Host Telemetry | [Windows Endpoint Telemetry — Sysmon and Event Log Correlation](blue-team/endpoint-security-001/README.md) |
+| EPS-002 | Endpoint Security / Log Analysis | [Linux SSH Authentication Log Analysis and SOC Triage](blue-team/endpoint-security-002/README.md) |
 
 ## Learning roadmap
 
