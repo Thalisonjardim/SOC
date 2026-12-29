@@ -25,10 +25,12 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | EPS-001 | Endpoint Security / Host Telemetry | [Windows Endpoint Telemetry — Sysmon and Event Log Correlation](blue-team/endpoint-security-001/README.md) |
 | EPS-002 | Endpoint Security / Log Analysis | [Linux SSH Authentication Log Analysis and SOC Triage](blue-team/endpoint-security-002/README.md) |
 | SIEM-001 | SIEM / Endpoint Detection & SOC Triage | [Wazuh — Windows Sysmon and Linux SSH Alert Correlation](blue-team/siem-001/README.md) |
+| TRIAGE-001 | SOC Alert Triage / Process Tree Analysis | [Account Discovery — Wazuh SCA Investigation](blue-team/soc-triage-001/README.md) |
 
 ## Learning roadmap
 
 Network forensics, SIEM and log analysis, threat intelligence, detection engineering, incident response and SOC automation.
 
 Future case studies will include objectives, environment, tools, methodology, evidence, findings, AI contribution where relevant, limitations and lessons learned.
+
 
