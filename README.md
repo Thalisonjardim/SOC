@@ -28,6 +28,7 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | TRIAGE-001 | SOC Alert Triage / Process Tree Analysis | [Account Discovery — Wazuh SCA Investigation](blue-team/soc-triage-001/README.md) |
 | DET-001 | Detection Engineering / SIEM | [Wazuh Custom Detection — Positive and Negative Controls](blue-team/detection-engineering-001/README.md) |
 | PHI-001 | Phishing / Email Security / Incident Triage | [Phishing Email Triage and Credential Exposure Response](blue-team/phishing-analysis-001/README.md) |
+| IR-001 | Incident Response / Tabletop Exercise | [Compromised Finance Identity — Incident Response and Handoff](blue-team/incident-response-001/README.md) |
 
 ## Learning roadmap
 
