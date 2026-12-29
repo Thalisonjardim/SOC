@@ -27,6 +27,7 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | SIEM-001 | SIEM / Endpoint Detection & SOC Triage | [Wazuh — Windows Sysmon and Linux SSH Alert Correlation](blue-team/siem-001/README.md) |
 | TRIAGE-001 | SOC Alert Triage / Process Tree Analysis | [Account Discovery — Wazuh SCA Investigation](blue-team/soc-triage-001/README.md) |
 | DET-001 | Detection Engineering / SIEM | [Wazuh Custom Detection — Positive and Negative Controls](blue-team/detection-engineering-001/README.md) |
+| PHI-001 | Phishing / Email Security / Incident Triage | [Phishing Email Triage and Credential Exposure Response](blue-team/phishing-analysis-001/README.md) |
 
 ## Learning roadmap
 

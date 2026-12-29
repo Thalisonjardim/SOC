@@ -1,0 +1,21 @@
+From: Microsoft Support <support@empresa.example>
+To: financeiro@empresa.example
+Reply-To: help@account-validation.invalid
+Return-Path: <notification@account-validation.invalid>
+Subject: Urgente: Validacao obrigatoria da conta
+Date: Tue, 29 Dec 2026 10:00:00 -0300
+Message-ID: <phi001-20261229@account-validation.invalid>
+Received: from mail.account-validation.invalid (203.0.113.45)
+ by gateway.empresa.example;
+ Tue, 29 Dec 2026 13:00:00 +0000
+Authentication-Results: gateway.empresa.example;
+ spf=pass smtp.mailfrom=account-validation.invalid;
+ dkim=pass header.d=account-validation.invalid;
+ dmarc=fail header.from=empresa.example
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Sua conta sera suspensa em duas horas.
+Valide suas credenciais no endereco abaixo:
+
+hxxps://account-validation[.]invalid/login
