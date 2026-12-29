@@ -26,6 +26,7 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | EPS-002 | Endpoint Security / Log Analysis | [Linux SSH Authentication Log Analysis and SOC Triage](blue-team/endpoint-security-002/README.md) |
 | SIEM-001 | SIEM / Endpoint Detection & SOC Triage | [Wazuh — Windows Sysmon and Linux SSH Alert Correlation](blue-team/siem-001/README.md) |
 | TRIAGE-001 | SOC Alert Triage / Process Tree Analysis | [Account Discovery — Wazuh SCA Investigation](blue-team/soc-triage-001/README.md) |
+| DET-001 | Detection Engineering / SIEM | [Wazuh Custom Detection — Positive and Negative Controls](blue-team/detection-engineering-001/README.md) |
 
 ## Learning roadmap
 

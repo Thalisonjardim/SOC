@@ -1,0 +1,8 @@
+<!-- Lab rule design: controlled marker, not a production maliciousness detector. -->
+<group name="local,windows,sysmon,secmindlab,">
+  <rule id="100100" level="4">
+    <if_sid>92004</if_sid>
+    <field name="win.eventdata.commandLine">SOC-WAZUH-DET-001</field>
+    <description>SecMindLab: Controlled PowerShell to CMD execution detected</description>
+  </rule>
+</group>
