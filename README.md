@@ -29,6 +29,7 @@ AI is a tool for improving analytical capability, not a substitute for technical
 | DET-001 | Detection Engineering / SIEM | [Wazuh Custom Detection — Positive and Negative Controls](blue-team/detection-engineering-001/README.md) |
 | PHI-001 | Phishing / Email Security / Incident Triage | [Phishing Email Triage and Credential Exposure Response](blue-team/phishing-analysis-001/README.md) |
 | IR-001 | Incident Response / Tabletop Exercise | [Compromised Finance Identity — Incident Response and Handoff](blue-team/incident-response-001/README.md) |
+| SIM-001 | SOC Operations / Tabletop Exercise | [Integrated SOC Tier 1 Shift Simulation](blue-team/soc-shift-simulation-001/README.md) |
 
 ## Learning roadmap
 
